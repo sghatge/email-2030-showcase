@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="email-2030-showcase bespoke project visual">
+<img src="assets/linkedin/01-email-2030.svg" width="720" alt="email-2030-showcase bespoke project visual — OPSFORGE LinkedIn showcase">
+
+<img src="assets/linkedin/04-ai-readable-email.svg" width="720" alt="Additional OPSFORGE LinkedIn showcase visual 1">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · EMAIL 2030 SHOWCASE**
 
